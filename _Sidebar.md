@@ -1,2 +1,1 @@
-# sfadfadf
-# adsfadfasf
+Power: [http://xknife.net/](http://xknife.net/)
